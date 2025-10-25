@@ -20,4 +20,5 @@ A Diorama-style game, heavily inspired by [Bleak Sword](https://en.wikipedia.org
 
 - **[PixiJS](https://pixijs.com/)** — HTML5 heavy lifting
 - **[Aseprite](https://www.aseprite.org/)** — Wonderful pixel art sprite editor
+- **[Parcel](https://parceljs.org/) - to build
 - VSCode for development
