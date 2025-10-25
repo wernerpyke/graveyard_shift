@@ -1,17 +1,17 @@
 # 🕹️ Browser-based Diorama Game and Basic Game Engine built on PixiJS
 
-A Diorama-style game, heavily inspired by Bleak Sword.
+A Diorama-style game, heavily inspired by [Bleak Sword](https://en.wikipedia.org/wiki/Bleak_Sword).
 
 ---
 
-## 🎯 Project Goals
-
-- 
+## 🎯 Project Structure
+- `diodrama`: the game itself with packaged assets
+- `diodrama-assets`: assets and source files (a bit of a mess)
+- `pixi-common`: semi-reusable, highly primitive game engine on top of PIXIJS
 
 ---
 
 ## 🧩 Features
-
 - 
 
 ---
