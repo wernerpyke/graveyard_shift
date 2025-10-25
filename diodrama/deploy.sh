@@ -4,6 +4,6 @@ pushd dist
 
 rm *.map
 
-aws s3 sync --delete . s3://fight-board  --acl public-read
+aws s3 sync --delete . s3://bucketname  --acl public-read
 
 popd
