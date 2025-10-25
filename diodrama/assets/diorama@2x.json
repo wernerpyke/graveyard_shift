@@ -1,0 +1,175 @@
+{"frames": {
+
+"border_badge_top.png":
+{
+	"frame": {"x":890,"y":156,"w":160,"h":64},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":160,"h":64},
+	"sourceSize": {"w":160,"h":64}
+},
+"border_corner.png":
+{
+	"frame": {"x":929,"y":576,"w":32,"h":24},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":7,"w":32,"h":24},
+	"sourceSize": {"w":32,"h":32}
+},
+"border_horizontal.png":
+{
+	"frame": {"x":929,"y":610,"w":256,"h":10},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":3,"w":256,"h":10},
+	"sourceSize": {"w":256,"h":16}
+},
+"border_vertical.png":
+{
+	"frame": {"x":945,"y":318,"w":10,"h":256},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":0,"w":10,"h":256},
+	"sourceSize": {"w":16,"h":256}
+},
+"character_damage_halo_0.png":
+{
+	"frame": {"x":885,"y":400,"w":80,"h":51},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":5,"y":13,"w":80,"h":51},
+	"sourceSize": {"w":90,"h":90}
+},
+"character_damage_halo_1.png":
+{
+	"frame": {"x":803,"y":452,"w":80,"h":51},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":5,"y":13,"w":80,"h":51},
+	"sourceSize": {"w":90,"h":90}
+},
+"character_damage_halo_2.png":
+{
+	"frame": {"x":803,"y":156,"w":85,"h":48},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":5,"y":13,"w":85,"h":48},
+	"sourceSize": {"w":90,"h":90}
+},
+"character_damage_halo_3.png":
+{
+	"frame": {"x":803,"y":253,"w":85,"h":42},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":5,"y":13,"w":85,"h":42},
+	"sourceSize": {"w":90,"h":90}
+},
+"character_damage_halo_4.png":
+{
+	"frame": {"x":803,"y":555,"w":80,"h":44},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":5,"y":11,"w":80,"h":44},
+	"sourceSize": {"w":90,"h":90}
+},
+"character_damage_halo_5.png":
+{
+	"frame": {"x":803,"y":505,"w":80,"h":48},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":5,"y":7,"w":80,"h":48},
+	"sourceSize": {"w":90,"h":90}
+},
+"character_damage_halo_6.png":
+{
+	"frame": {"x":803,"y":396,"w":80,"h":54},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":5,"y":1,"w":80,"h":54},
+	"sourceSize": {"w":90,"h":90}
+},
+"character_damage_halo_7.png":
+{
+	"frame": {"x":888,"y":318,"w":80,"h":55},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":5,"y":0,"w":80,"h":55},
+	"sourceSize": {"w":90,"h":90}
+},
+"character_damage_halo_8.png":
+{
+	"frame": {"x":803,"y":297,"w":83,"h":53},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":2,"w":83,"h":53},
+	"sourceSize": {"w":90,"h":90}
+},
+"character_damage_halo_9.png":
+{
+	"frame": {"x":803,"y":206,"w":85,"h":45},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":10,"w":85,"h":45},
+	"sourceSize": {"w":90,"h":90}
+},
+"character_damage_halo_10.png":
+{
+	"frame": {"x":803,"y":352,"w":83,"h":42},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":13,"w":83,"h":42},
+	"sourceSize": {"w":90,"h":90}
+},
+"character_damage_halo_11.png":
+{
+	"frame": {"x":885,"y":564,"w":80,"h":42},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":5,"y":13,"w":80,"h":42},
+	"sourceSize": {"w":90,"h":90}
+},
+"character_damage_halo_12.png":
+{
+	"frame": {"x":885,"y":482,"w":80,"h":48},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":5,"y":13,"w":80,"h":48},
+	"sourceSize": {"w":90,"h":90}
+},
+"foundation.png":
+{
+	"frame": {"x":1,"y":803,"w":800,"h":120},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":800,"h":120},
+	"sourceSize": {"w":800,"h":120}
+},
+"moon.png":
+{
+	"frame": {"x":803,"y":1,"w":153,"h":153},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":153,"h":153},
+	"sourceSize": {"w":153,"h":153}
+},
+"surface.png":
+{
+	"frame": {"x":1,"y":1,"w":800,"h":800},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":800,"h":800},
+	"sourceSize": {"w":800,"h":800}
+}},
+"animations": {
+	"character_damage_halo": ["character_damage_halo_0.png","character_damage_halo_1.png","character_damage_halo_2.png","character_damage_halo_3.png","character_damage_halo_4.png","character_damage_halo_5.png","character_damage_halo_6.png","character_damage_halo_7.png","character_damage_halo_8.png","character_damage_halo_9.png","character_damage_halo_10.png","character_damage_halo_11.png","character_damage_halo_12.png"]
+},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "diorama@2x.png",
+	"format": "RGBA8888",
+	"size": {"w":957,"h":924},
+	"scale": "0.5",
+	"smartupdate": "$TexturePacker:SmartUpdate:52c535c7674e01a5ad38fbcf15a08b78:75c19e28c391fc502ec335dedcf4acc9:097fae924282465292836da7ec43e755$"
+}
+}

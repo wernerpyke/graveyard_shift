@@ -1,0 +1,112 @@
+{"frames": {
+
+"pond_wall_0.png":
+{
+	"frame": {"x":1,"y":200,"w":85,"h":94},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":11,"y":0,"w":85,"h":94},
+	"sourceSize": {"w":96,"h":96}
+},
+"pond_wall_1.png":
+{
+	"frame": {"x":1,"y":287,"w":96,"h":96},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":96,"h":96},
+	"sourceSize": {"w":96,"h":96}
+},
+"pond_wall_2.png":
+{
+	"frame": {"x":99,"y":287,"w":96,"h":96},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":96,"h":96},
+	"sourceSize": {"w":96,"h":96}
+},
+"pond_wall_3.png":
+{
+	"frame": {"x":97,"y":200,"w":85,"h":94},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":85,"h":94},
+	"sourceSize": {"w":96,"h":96}
+},
+"pond_wall_4.png":
+{
+	"frame": {"x":1,"y":1,"w":94,"h":53},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":1,"w":94,"h":53},
+	"sourceSize": {"w":96,"h":54}
+},
+"pond_wall_5.png":
+{
+	"frame": {"x":97,"y":1,"w":93,"h":53},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":1,"w":93,"h":53},
+	"sourceSize": {"w":96,"h":54}
+},
+"pond_wall_6.png":
+{
+	"frame": {"x":1,"y":125,"w":94,"h":73},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":23,"w":94,"h":73},
+	"sourceSize": {"w":96,"h":96}
+},
+"pond_wall_7.png":
+{
+	"frame": {"x":97,"y":125,"w":94,"h":73},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":23,"w":94,"h":73},
+	"sourceSize": {"w":96,"h":96}
+},
+"pond_wall_8.png":
+{
+	"frame": {"x":1,"y":56,"w":96,"h":67},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":29,"w":96,"h":67},
+	"sourceSize": {"w":96,"h":96}
+},
+"pond_wall_9.png":
+{
+	"frame": {"x":99,"y":56,"w":96,"h":67},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":29,"w":96,"h":67},
+	"sourceSize": {"w":96,"h":96}
+},
+"pond_water_0.png":
+{
+	"frame": {"x":1,"y":385,"w":192,"h":192},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":192,"h":192},
+	"sourceSize": {"w":192,"h":192}
+},
+"pond_water_1.png":
+{
+	"frame": {"x":1,"y":579,"w":192,"h":192},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":192,"h":192},
+	"sourceSize": {"w":192,"h":192}
+}},
+"animations": {
+	"pond_wall": ["pond_wall_0.png","pond_wall_1.png","pond_wall_2.png","pond_wall_3.png","pond_wall_4.png","pond_wall_5.png","pond_wall_6.png","pond_wall_7.png","pond_wall_8.png","pond_wall_9.png"],
+	"pond_water": ["pond_water_0.png","pond_water_1.png"]
+},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "pond@3x.png",
+	"format": "RGBA8888",
+	"size": {"w":196,"h":772},
+	"scale": "0.75",
+	"smartupdate": "$TexturePacker:SmartUpdate:8b6e9ec01ccb3eefdd05ff779006b35f:58ded486dcb66ef0f00e8476142c15b5:5f89200fefd085dde1035656514ad1fd$"
+}
+}

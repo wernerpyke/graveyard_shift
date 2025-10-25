@@ -1,0 +1,28 @@
+{"frames": {
+
+"s3_foreground_trees.png":
+{
+	"frame": {"x":1124,"y":1,"w":434,"h":371},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":13,"w":434,"h":371},
+	"sourceSize": {"w":434,"h":384}
+},
+"s3_giant_tree.png":
+{
+	"frame": {"x":1,"y":1,"w":1121,"h":856},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":31,"y":26,"w":1121,"h":856},
+	"sourceSize": {"w":1152,"h":882}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "giant-tree@3x.png",
+	"format": "RGBA8888",
+	"size": {"w":1496,"h":858},
+	"scale": "0.75",
+	"smartupdate": "$TexturePacker:SmartUpdate:455b30ce832401504e71101d13e98fc2:42e097599dcb2aebe3c24e314544c3a7:c2c7e700e693714795aa3b1ecfd9e9cd$"
+}
+}

@@ -1,0 +1,19 @@
+{
+  "name": "diodrama",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "pixi-common": "file:../pixi-common",
+    "pixi.js": "^6.0.1"
+  },
+  "devDependencies": {
+    "cssnano": "^4.1.10",
+    "eslint": "^7.22.0"
+  }
+}

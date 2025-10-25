@@ -1,0 +1,162 @@
+{"frames": {
+
+"button_one_0.png":
+{
+	"frame": {"x":1,"y":706,"w":54,"h":54},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":3,"w":54,"h":54},
+	"sourceSize": {"w":60,"h":60}
+},
+"button_one_1.png":
+{
+	"frame": {"x":1,"y":582,"w":60,"h":60},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":60,"h":60},
+	"sourceSize": {"w":60,"h":60}
+},
+"button_two_0.png":
+{
+	"frame": {"x":57,"y":714,"w":54,"h":54},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":3,"w":54,"h":54},
+	"sourceSize": {"w":60,"h":60}
+},
+"button_two_1.png":
+{
+	"frame": {"x":1,"y":644,"w":60,"h":60},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":60,"h":60},
+	"sourceSize": {"w":60,"h":60}
+},
+"countdown_0.png":
+{
+	"frame": {"x":63,"y":582,"w":42,"h":50},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":9,"y":5,"w":42,"h":50},
+	"sourceSize": {"w":60,"h":60}
+},
+"countdown_1.png":
+{
+	"frame": {"x":63,"y":626,"w":42,"h":50},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":9,"y":5,"w":42,"h":50},
+	"sourceSize": {"w":60,"h":60}
+},
+"countdown_2.png":
+{
+	"frame": {"x":63,"y":670,"w":42,"h":50},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":9,"y":5,"w":42,"h":50},
+	"sourceSize": {"w":60,"h":60}
+},
+"countdown_3.png":
+{
+	"frame": {"x":1,"y":762,"w":42,"h":50},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":9,"y":5,"w":42,"h":50},
+	"sourceSize": {"w":60,"h":60}
+},
+"countdown_4.png":
+{
+	"frame": {"x":53,"y":770,"w":42,"h":50},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":9,"y":5,"w":42,"h":50},
+	"sourceSize": {"w":60,"h":60}
+},
+"countdown_5.png":
+{
+	"frame": {"x":1,"y":806,"w":42,"h":50},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":9,"y":5,"w":42,"h":50},
+	"sourceSize": {"w":60,"h":60}
+},
+"countdown_6.png":
+{
+	"frame": {"x":53,"y":814,"w":42,"h":50},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":9,"y":5,"w":42,"h":50},
+	"sourceSize": {"w":60,"h":60}
+},
+"countdown_7.png":
+{
+	"frame": {"x":1,"y":850,"w":42,"h":50},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":9,"y":5,"w":42,"h":50},
+	"sourceSize": {"w":60,"h":60}
+},
+"countdown_8.png":
+{
+	"frame": {"x":45,"y":858,"w":42,"h":50},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":9,"y":5,"w":42,"h":50},
+	"sourceSize": {"w":60,"h":60}
+},
+"dpad_0.png":
+{
+	"frame": {"x":1,"y":470,"w":111,"h":110},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":4,"y":5,"w":111,"h":110},
+	"sourceSize": {"w":120,"h":120}
+},
+"dpad_1.png":
+{
+	"frame": {"x":1,"y":1,"w":111,"h":115},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":4,"y":0,"w":111,"h":115},
+	"sourceSize": {"w":120,"h":120}
+},
+"dpad_2.png":
+{
+	"frame": {"x":1,"y":118,"w":111,"h":115},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":4,"y":5,"w":111,"h":115},
+	"sourceSize": {"w":120,"h":120}
+},
+"dpad_3.png":
+{
+	"frame": {"x":1,"y":353,"w":115,"h":110},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":5,"w":115,"h":110},
+	"sourceSize": {"w":120,"h":120}
+},
+"dpad_4.png":
+{
+	"frame": {"x":1,"y":235,"w":116,"h":110},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":4,"y":5,"w":116,"h":110},
+	"sourceSize": {"w":120,"h":120}
+}},
+"animations": {
+	"button_one": ["button_one_0.png","button_one_1.png"],
+	"button_two": ["button_two_0.png","button_two_1.png"],
+	"countdown": ["countdown_0.png","countdown_1.png","countdown_2.png","countdown_3.png","countdown_4.png","countdown_5.png","countdown_6.png","countdown_7.png","countdown_8.png"],
+	"dpad": ["dpad_0.png","dpad_1.png","dpad_2.png","dpad_3.png","dpad_4.png"]
+},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "controls.png",
+	"format": "RGBA8888",
+	"size": {"w":114,"h":901},
+	"scale": "0.25",
+	"smartupdate": "$TexturePacker:SmartUpdate:41c3a683d17a706de687141beb3831eb:83dbe3a5816406df105467466503b380:8e493a5e4e52b315651823d646406ebc$"
+}
+}

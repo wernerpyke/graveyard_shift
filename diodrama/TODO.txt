@@ -1,0 +1,12 @@
+Three successive hits - restore health
+Pacifist mode
+
+
+
+Reddit: MP4
+GameJolt: MP4
+Itch: GIF 3MB
+NewGrounds: GIF 80 frames
+
+
+Devlog: The comba​t system is now kinda functional - bash an enemy and then absorb them. But watch out! They bash back.

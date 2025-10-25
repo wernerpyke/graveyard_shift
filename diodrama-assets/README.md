@@ -1,0 +1,2 @@
+## 🧩 Attribution
+- The environmental sprites in this game are from [The Japan Collection: Forest Graveyard](https://www.gamedevmarket.net/asset/forest-graveyard-game-assets) by [GuttyKreum] (https://www.gamedevmarket.net/member/guttykreum) 

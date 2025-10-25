@@ -1,0 +1,162 @@
+{"frames": {
+
+"button_one_0.png":
+{
+	"frame": {"x":1,"y":347,"w":155,"h":155},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":12,"y":12,"w":155,"h":155},
+	"sourceSize": {"w":180,"h":180}
+},
+"button_one_1.png":
+{
+	"frame": {"x":1431,"y":330,"w":180,"h":180},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":180,"h":180},
+	"sourceSize": {"w":180,"h":180}
+},
+"button_two_0.png":
+{
+	"frame": {"x":158,"y":347,"w":155,"h":155},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":12,"y":12,"w":155,"h":155},
+	"sourceSize": {"w":180,"h":180}
+},
+"button_two_1.png":
+{
+	"frame": {"x":1613,"y":330,"w":180,"h":180},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":180,"h":180},
+	"sourceSize": {"w":180,"h":180}
+},
+"countdown_0.png":
+{
+	"frame": {"x":315,"y":347,"w":122,"h":144},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":29,"y":18,"w":122,"h":144},
+	"sourceSize": {"w":180,"h":180}
+},
+"countdown_1.png":
+{
+	"frame": {"x":439,"y":347,"w":122,"h":144},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":29,"y":18,"w":122,"h":144},
+	"sourceSize": {"w":180,"h":180}
+},
+"countdown_2.png":
+{
+	"frame": {"x":563,"y":347,"w":122,"h":144},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":29,"y":18,"w":122,"h":144},
+	"sourceSize": {"w":180,"h":180}
+},
+"countdown_3.png":
+{
+	"frame": {"x":687,"y":346,"w":122,"h":144},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":29,"y":18,"w":122,"h":144},
+	"sourceSize": {"w":180,"h":180}
+},
+"countdown_4.png":
+{
+	"frame": {"x":811,"y":346,"w":122,"h":144},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":29,"y":18,"w":122,"h":144},
+	"sourceSize": {"w":180,"h":180}
+},
+"countdown_5.png":
+{
+	"frame": {"x":935,"y":346,"w":122,"h":144},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":29,"y":18,"w":122,"h":144},
+	"sourceSize": {"w":180,"h":180}
+},
+"countdown_6.png":
+{
+	"frame": {"x":1059,"y":346,"w":122,"h":144},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":29,"y":18,"w":122,"h":144},
+	"sourceSize": {"w":180,"h":180}
+},
+"countdown_7.png":
+{
+	"frame": {"x":1183,"y":346,"w":122,"h":144},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":29,"y":18,"w":122,"h":144},
+	"sourceSize": {"w":180,"h":180}
+},
+"countdown_8.png":
+{
+	"frame": {"x":1307,"y":346,"w":122,"h":144},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":29,"y":18,"w":122,"h":144},
+	"sourceSize": {"w":180,"h":180}
+},
+"dpad_0.png":
+{
+	"frame": {"x":1317,"y":1,"w":327,"h":327},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":16,"y":16,"w":327,"h":327},
+	"sourceSize": {"w":360,"h":360}
+},
+"dpad_1.png":
+{
+	"frame": {"x":659,"y":1,"w":327,"h":343},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":16,"y":0,"w":327,"h":343},
+	"sourceSize": {"w":360,"h":360}
+},
+"dpad_2.png":
+{
+	"frame": {"x":1,"y":1,"w":327,"h":344},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":16,"y":16,"w":327,"h":344},
+	"sourceSize": {"w":360,"h":360}
+},
+"dpad_3.png":
+{
+	"frame": {"x":988,"y":1,"w":343,"h":327},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":16,"w":343,"h":327},
+	"sourceSize": {"w":360,"h":360}
+},
+"dpad_4.png":
+{
+	"frame": {"x":330,"y":1,"w":344,"h":327},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":16,"y":16,"w":344,"h":327},
+	"sourceSize": {"w":360,"h":360}
+}},
+"animations": {
+	"button_one": ["button_one_0.png","button_one_1.png"],
+	"button_two": ["button_two_0.png","button_two_1.png"],
+	"countdown": ["countdown_0.png","countdown_1.png","countdown_2.png","countdown_3.png","countdown_4.png","countdown_5.png","countdown_6.png","countdown_7.png","countdown_8.png"],
+	"dpad": ["dpad_0.png","dpad_1.png","dpad_2.png","dpad_3.png","dpad_4.png"]
+},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "controls@3x.png",
+	"format": "RGBA8888",
+	"size": {"w":1794,"h":511},
+	"scale": "0.75",
+	"smartupdate": "$TexturePacker:SmartUpdate:41c3a683d17a706de687141beb3831eb:83dbe3a5816406df105467466503b380:8e493a5e4e52b315651823d646406ebc$"
+}
+}

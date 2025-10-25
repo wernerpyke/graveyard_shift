@@ -1,0 +1,335 @@
+{"frames": {
+
+"wolf_0.png":
+{
+	"frame": {"x":652,"y":187,"w":38,"h":42},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":12,"y":17,"w":38,"h":42},
+	"sourceSize": {"w":60,"h":94}
+},
+"wolf_1.png":
+{
+	"frame": {"x":786,"y":149,"w":41,"h":64},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":11,"y":17,"w":41,"h":64},
+	"sourceSize": {"w":60,"h":94}
+},
+"wolf_2.png":
+{
+	"frame": {"x":237,"y":1,"w":54,"h":92},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":2,"w":54,"h":92},
+	"sourceSize": {"w":60,"h":94}
+},
+"wolf_3.png":
+{
+	"frame": {"x":240,"y":95,"w":54,"h":92},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":2,"w":54,"h":92},
+	"sourceSize": {"w":60,"h":94}
+},
+"wolf_4.png":
+{
+	"frame": {"x":293,"y":1,"w":54,"h":92},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":2,"w":54,"h":92},
+	"sourceSize": {"w":60,"h":94}
+},
+"wolf_5.png":
+{
+	"frame": {"x":296,"y":95,"w":54,"h":92},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":2,"w":54,"h":92},
+	"sourceSize": {"w":60,"h":94}
+},
+"wolf_6.png":
+{
+	"frame": {"x":349,"y":1,"w":54,"h":92},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":2,"w":54,"h":92},
+	"sourceSize": {"w":60,"h":94}
+},
+"wolf_7.png":
+{
+	"frame": {"x":352,"y":95,"w":54,"h":92},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":2,"w":54,"h":92},
+	"sourceSize": {"w":60,"h":94}
+},
+"wolf_8.png":
+{
+	"frame": {"x":405,"y":1,"w":54,"h":92},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":2,"w":54,"h":92},
+	"sourceSize": {"w":60,"h":94}
+},
+"wolf_9.png":
+{
+	"frame": {"x":408,"y":95,"w":54,"h":92},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":2,"w":54,"h":92},
+	"sourceSize": {"w":60,"h":94}
+},
+"wolf_10.png":
+{
+	"frame": {"x":58,"y":1,"w":58,"h":92},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":2,"w":58,"h":92},
+	"sourceSize": {"w":60,"h":94}
+},
+"wolf_11.png":
+{
+	"frame": {"x":123,"y":95,"w":57,"h":92},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":2,"w":57,"h":92},
+	"sourceSize": {"w":60,"h":94}
+},
+"wolf_12.png":
+{
+	"frame": {"x":178,"y":1,"w":57,"h":92},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":1,"w":57,"h":92},
+	"sourceSize": {"w":60,"h":94}
+},
+"wolf_13.png":
+{
+	"frame": {"x":63,"y":95,"w":58,"h":92},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":1,"w":58,"h":92},
+	"sourceSize": {"w":60,"h":94}
+},
+"wolf_14.png":
+{
+	"frame": {"x":523,"y":1,"w":58,"h":91},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":0,"w":58,"h":91},
+	"sourceSize": {"w":60,"h":94}
+},
+"wolf_15.png":
+{
+	"frame": {"x":118,"y":1,"w":58,"h":92},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":1,"w":58,"h":92},
+	"sourceSize": {"w":60,"h":94}
+},
+"wolf_16.png":
+{
+	"frame": {"x":1,"y":190,"w":60,"h":91},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":2,"w":60,"h":91},
+	"sourceSize": {"w":60,"h":94}
+},
+"wolf_17.png":
+{
+	"frame": {"x":94,"y":189,"w":60,"h":91},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":60,"h":91},
+	"sourceSize": {"w":60,"h":94}
+},
+"wolf_18.png":
+{
+	"frame": {"x":187,"y":189,"w":60,"h":91},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":60,"h":91},
+	"sourceSize": {"w":60,"h":94}
+},
+"wolf_19.png":
+{
+	"frame": {"x":1,"y":96,"w":60,"h":92},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":2,"w":60,"h":92},
+	"sourceSize": {"w":60,"h":94}
+},
+"wolf_20.png":
+{
+	"frame": {"x":280,"y":189,"w":60,"h":91},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":2,"w":60,"h":91},
+	"sourceSize": {"w":60,"h":94}
+},
+"wolf_21.png":
+{
+	"frame": {"x":373,"y":189,"w":60,"h":91},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":60,"h":91},
+	"sourceSize": {"w":60,"h":94}
+},
+"wolf_22.png":
+{
+	"frame": {"x":461,"y":1,"w":60,"h":91},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":60,"h":91},
+	"sourceSize": {"w":60,"h":94}
+},
+"wolf_23.png":
+{
+	"frame": {"x":464,"y":94,"w":59,"h":91},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":2,"w":59,"h":91},
+	"sourceSize": {"w":60,"h":94}
+},
+"wolf_24.png":
+{
+	"frame": {"x":466,"y":187,"w":55,"h":91},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":3,"w":55,"h":91},
+	"sourceSize": {"w":60,"h":94}
+},
+"wolf_25.png":
+{
+	"frame": {"x":525,"y":94,"w":55,"h":91},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":3,"w":55,"h":91},
+	"sourceSize": {"w":60,"h":94}
+},
+"wolf_26.png":
+{
+	"frame": {"x":559,"y":187,"w":55,"h":91},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":3,"w":55,"h":91},
+	"sourceSize": {"w":60,"h":94}
+},
+"wolf_27.png":
+{
+	"frame": {"x":582,"y":94,"w":55,"h":91},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":3,"w":55,"h":91},
+	"sourceSize": {"w":60,"h":94}
+},
+"wolf_28.png":
+{
+	"frame": {"x":1,"y":1,"w":55,"h":93},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":1,"w":55,"h":93},
+	"sourceSize": {"w":60,"h":94}
+},
+"wolf_29.png":
+{
+	"frame": {"x":182,"y":95,"w":56,"h":92},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":2,"w":56,"h":92},
+	"sourceSize": {"w":60,"h":94}
+},
+"wolf_30.png":
+{
+	"frame": {"x":583,"y":1,"w":55,"h":91},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":3,"w":55,"h":91},
+	"sourceSize": {"w":60,"h":94}
+},
+"wolf_31.png":
+{
+	"frame": {"x":639,"y":94,"w":55,"h":91},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":3,"w":55,"h":91},
+	"sourceSize": {"w":60,"h":94}
+},
+"wolf_32.png":
+{
+	"frame": {"x":640,"y":1,"w":52,"h":88},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":5,"y":6,"w":52,"h":88},
+	"sourceSize": {"w":60,"h":94}
+},
+"wolf_33.png":
+{
+	"frame": {"x":745,"y":1,"w":48,"h":82},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":7,"y":12,"w":48,"h":82},
+	"sourceSize": {"w":60,"h":94}
+},
+"wolf_34.png":
+{
+	"frame": {"x":696,"y":173,"w":45,"h":76},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":8,"y":18,"w":45,"h":76},
+	"sourceSize": {"w":60,"h":94}
+},
+"wolf_35.png":
+{
+	"frame": {"x":743,"y":173,"w":41,"h":69},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":25,"w":41,"h":69},
+	"sourceSize": {"w":60,"h":94}
+},
+"wolf_36.png":
+{
+	"frame": {"x":696,"y":87,"w":47,"h":84},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":6,"y":9,"w":47,"h":84},
+	"sourceSize": {"w":60,"h":94}
+},
+"wolf_37.png":
+{
+	"frame": {"x":694,"y":1,"w":49,"h":84},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":6,"y":9,"w":49,"h":84},
+	"sourceSize": {"w":60,"h":94}
+},
+"wolf_38.png":
+{
+	"frame": {"x":745,"y":51,"w":47,"h":81},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":7,"y":10,"w":47,"h":81},
+	"sourceSize": {"w":60,"h":94}
+},
+"wolf_39.png":
+{
+	"frame": {"x":745,"y":100,"w":47,"h":81},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":6,"y":10,"w":47,"h":81},
+	"sourceSize": {"w":60,"h":94}
+}},
+"animations": {
+	"wolf": ["wolf_0.png","wolf_1.png","wolf_2.png","wolf_3.png","wolf_4.png","wolf_5.png","wolf_6.png","wolf_7.png","wolf_8.png","wolf_9.png","wolf_10.png","wolf_11.png","wolf_12.png","wolf_13.png","wolf_14.png","wolf_15.png","wolf_16.png","wolf_17.png","wolf_18.png","wolf_19.png","wolf_20.png","wolf_21.png","wolf_22.png","wolf_23.png","wolf_24.png","wolf_25.png","wolf_26.png","wolf_27.png","wolf_28.png","wolf_29.png","wolf_30.png","wolf_31.png","wolf_32.png","wolf_33.png","wolf_34.png","wolf_35.png","wolf_36.png","wolf_37.png","wolf_38.png","wolf_39.png"]
+},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "wolf.png",
+	"format": "RGBA8888",
+	"size": {"w":828,"h":251},
+	"scale": "0.25",
+	"smartupdate": "$TexturePacker:SmartUpdate:57e94007608553b09abf3c2267cb08b2:b98740bdab33fd236a4d782512015ee4:7bc832f89f7695d114641fcfeabe114b$"
+}
+}

@@ -1,0 +1,96 @@
+{"frames": {
+
+"rewards_background.png":
+{
+	"frame": {"x":581,"y":1,"w":800,"h":1200},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":800,"h":1200},
+	"sourceSize": {"w":800,"h":1200}
+},
+"rewards_block.png":
+{
+	"frame": {"x":1945,"y":1,"w":138,"h":144},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":13,"y":11,"w":138,"h":144},
+	"sourceSize": {"w":160,"h":160}
+},
+"rewards_button_0.png":
+{
+	"frame": {"x":581,"y":803,"w":680,"h":188},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":680,"h":188},
+	"sourceSize": {"w":680,"h":188}
+},
+"rewards_button_1.png":
+{
+	"frame": {"x":1263,"y":803,"w":680,"h":188},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":680,"h":188},
+	"sourceSize": {"w":680,"h":188}
+},
+"rewards_dash.png":
+{
+	"frame": {"x":1945,"y":141,"w":142,"h":155},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":9,"y":0,"w":142,"h":155},
+	"sourceSize": {"w":160,"h":160}
+},
+"rewards_health.png":
+{
+	"frame": {"x":1783,"y":1,"w":154,"h":148},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":5,"w":154,"h":148},
+	"sourceSize": {"w":160,"h":160}
+},
+"rewards_luck.png":
+{
+	"frame": {"x":1945,"y":800,"w":142,"h":153},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":9,"y":0,"w":142,"h":153},
+	"sourceSize": {"w":160,"h":160}
+},
+"rewards_ok_button_0.png":
+{
+	"frame": {"x":1,"y":1,"w":912,"h":288},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":912,"h":288},
+	"sourceSize": {"w":912,"h":288}
+},
+"rewards_ok_button_1.png":
+{
+	"frame": {"x":291,"y":1,"w":912,"h":288},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":912,"h":288},
+	"sourceSize": {"w":912,"h":288}
+},
+"rewards_title.png":
+{
+	"frame": {"x":1783,"y":298,"w":500,"h":210},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":500,"h":210},
+	"sourceSize": {"w":500,"h":210}
+}},
+"animations": {
+	"rewards_button": ["rewards_button_0.png","rewards_button_1.png"],
+	"rewards_ok_button": ["rewards_ok_button_0.png","rewards_ok_button_1.png"]
+},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "rewards@4x.png",
+	"format": "RGBA8888",
+	"size": {"w":2090,"h":992},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:174f121b3842f9effbe06c51e4781d3a:f55ecaf8d850b3c19adee624f19bb650:15b520aa86ce8db503e631ce9ab33ba9$"
+}
+}
